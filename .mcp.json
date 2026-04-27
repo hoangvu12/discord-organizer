@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "discord-organizer": {
+      "command": "bun",
+      "args": ["run", "mcp"]
+    }
+  }
+}

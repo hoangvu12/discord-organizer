@@ -1,0 +1,6 @@
+.env
+node_modules/
+backups/
+guilds.json
+plan.json
+*.log
